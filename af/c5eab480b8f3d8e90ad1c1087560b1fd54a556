@@ -1,0 +1,19 @@
+account-and-billing.md
+  s_7a4406c21cc0d8::t_e344b9ad4e6f69 45-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "afc5eab480b8f3d8e90ad1c1087560b1fd54a556",
+  "prompts": {},
+  "sessions": {
+    "s_7a4406c21cc0d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2922532b-d345-4df1-8873-04f195fe2e6e",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Raveen Beemsingh <raveen.b@gmail.com>"
+    }
+  }
+}
