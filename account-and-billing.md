@@ -4,12 +4,12 @@
 
 Every plan is a weekly budget of **Lane Cycles** — the operating passes Lane runs on your brand. A Cycle is a full working session: reading signals, drafting answers to your questions, and preparing proposals for your approval.
 
-| Plan | Price | Active spaces (brands) | Lane Cycles per week | Max Cycles per space per week |
-| --- | --- | --- | --- | --- |
-| **Discover** | $100/mo | 1 | 1 | 1 |
-| **Growth** | $500/mo | 5 | 5 | 2 |
-| **Scale** | $1,500/mo | 15 | 15 | 3 |
-| **Agency** | $3,500/mo | 35 | 35 | 5 |
+| Plan | Price | Active spaces (brands) | Lane Cycles per week | Max Cycles per space per week | AI credits per paid month |
+| --- | --- | --- | --- | --- | --- |
+| **Discover** | $100/mo | 1 | 1 | 1 | 1,000 |
+| **Growth** | $500/mo | 5 | 5 | 2 | 5,000 |
+| **Scale** | $1,500/mo | 15 | 15 | 3 | 15,000 |
+| **Agency** | $3,500/mo | 35 | 35 | 5 | 35,000 |
 
 You can change plans any time from **Profile → Billing → Change plan**.
 
@@ -20,20 +20,33 @@ You can change plans any time from **Profile → Billing → Change plan**.
 - You can see how many Cycles you have left this week in the **header** (on any brand page) and in **Profile → Billing**.
 - When you've used all your Cycles for the week, Lane pauses scheduled runs until the fresh budget opens Monday. Anything already queued picks up in the new week.
 
+## AI credits
+
+AI credits pay for Lane's AI work. Chat, lead generation, traction and Lane's other AI work all draw on them. How many a task uses depends on the work involved.
+
+- **One balance for your account.** All your brands share it.
+- **Plan credits:** every $100 of your monthly plan fee, extra spaces included, adds 1,000 credits with each paid month. Use them within that billing period: unused plan credits do not carry over to the next one.
+- **Starter credits:** a new account gets 100 credits, which last 30 days. Plan credits start with your first paid invoice, so during a free trial your starter credits are what you have.
+- **Where to see them:** **Profile → AI credits** shows your balance.
+- **When they run out:** Lane puts new AI work on hold while your balance is empty. It can resume once credits are added, for example when your next paid billing period starts. There is no separate cap on how much of your balance you can use.
+
+AI credits and Lane Cycles are different things: Cycles set how often Lane runs, and credits pay for the AI work.
+
 ## Add-ons
 
 Tailor your plan with monthly add-ons:
 
 | Add-on | Price | What it adds |
 | --- | --- | --- |
-| Extra space | $100/mo | One more active brand or voice space |
+| Extra space | $100/mo | One more active brand or voice space, one more weekly Cycle, and 1,000 more AI credits per paid month |
 | Expert controls | $100/mo | Advanced steering for how Lane works |
-| Platform chat | $100/mo | Chat with Lane across your workspace |
 | Team collaboration | $200/mo | Bring your team into the workspace |
+
+Chat no longer needs an add-on: it uses your AI credits. If you still pay for the old Platform chat add-on, you can remove it.
 
 ## External operating budget
 
-Your plan covers Lane's Cycles — the analysis, planning, and drafting. **External spend** (AI models, media generation, email sending, data, and ads) is a separate operating budget that you approve and control. Lane never spends it without your approval, and it is never billed as Cycle overage.
+Lane's own AI work, including strategy, drafting, and AI-generated copy, images, and video, draws on your AI credits. Once something goes live on a connected platform, such as running paid ads, sending an email or SMS campaign, or hosting a landing page, that platform's own cost is a separate operating budget that you approve and control. Lane never spends it without your approval, and it is never billed as Cycle overage.
 
 ## Founding offer
 
