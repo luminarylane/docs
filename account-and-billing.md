@@ -42,6 +42,8 @@ Tailor your plan with monthly add-ons:
 | Expert controls | $100/mo | Advanced steering for how Lane works |
 | Team collaboration | $200/mo | Bring your team into the workspace |
 
+Removing an extra space takes effect at once. You get no money back for the rest of that billing period, and later bills no longer include it. If you add it again in the same period, you are charged for it again.
+
 Chat no longer needs an add-on: it uses your AI credits. If you still pay for the old Platform chat add-on, you can remove it.
 
 ## External operating budget
