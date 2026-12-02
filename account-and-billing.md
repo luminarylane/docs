@@ -50,9 +50,9 @@ Chat no longer needs an add-on: it uses your AI credits. If you still pay for th
 
 Lane's own AI work, including strategy, drafting, and AI-generated copy, images, and video, draws on your AI credits. Once something goes live on a connected platform, such as running paid ads, sending an email or SMS campaign, or hosting a landing page, that platform's own cost is a separate operating budget that you approve and control. Lane never spends it without your approval, and it is never billed as Cycle overage.
 
-## Founding offer
+## Free trial
 
-During our launch window: **50% off your first month**, then the published monthly price unless you cancel. One per account. A card is required — this is a discounted paid subscription, not a free trial.
+The Discover plan includes a **30-day free trial** for new subscribers, then $100/month. A card is required, and you aren't charged if you cancel before the trial ends. There is one free trial per account. Growth, Scale and Agency don't include a trial. Plan AI credits start with your first paid invoice; during the trial, your 100 starter credits are what you have.
 
 ## Managing billing
 
