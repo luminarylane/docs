@@ -22,7 +22,14 @@ You can change plans any time from **Profile → Billing → Change plan**.
 
 ## AI credits
 
-AI credits pay for Lane's AI work. Chat, lead generation, traction and Lane's other AI work all draw on them. How many a task uses depends on the work involved.
+AI credits pay for Lane's AI work, whichever feature does it. How many a task uses depends on the work involved.
+
+- **Lead generation:** finding and checking leads for a brand.
+- **Traction:** testing channels and running the work that comes out of it.
+- **Chat:** talking to Lane about your brands. It no longer needs an add-on.
+- **Lane's other AI work:** strategy, drafting, and AI-generated copy, images, and video.
+
+As Lane adds more features, they draw on the same balance. You never buy credits for one feature at a time.
 
 - **One balance for your account.** All your brands share it.
 - **Plan credits:** every $100 of your monthly plan fee, extra spaces included, adds 1,000 credits with each paid month. Use them within that billing period: unused plan credits do not carry over to the next one.
