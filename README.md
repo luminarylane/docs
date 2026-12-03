@@ -1,6 +1,6 @@
 # Luminary Lane Documentation
 
-Luminary Lane is your AI marketing team. Lane — your AI CMO — studies your brand, watches your market, and drafts campaigns, posts, and outreach for you to review. Every proposal waits for your approval before anything is published or sent. Nothing ships without you.
+Luminary Lane is your AI marketing team. Lane — your AI CMO — studies your brand, watches your market, and drafts campaigns, posts, and outreach for you to review. Drafts wait for approval before anything is published or sent: yours in the app, or through an AI agent you have chosen to connect.
 
 ## Quick start
 
@@ -10,11 +10,12 @@ Luminary Lane is your AI marketing team. Lane — your AI CMO — studies your b
 
 ## Guides
 
-- [Account & billing](account-and-billing.md) — plans, weekly Lane Cycles, add-ons, and how billing works
+- [Account & billing](account-and-billing.md) — plans, weekly Lane Cycles, AI credits, add-ons, and how billing works
 - [Brand onboarding](brand-onboarding.md) — your first-run walkthrough and a tour of the workspace
+- [Lead generation](lead-generation.md) — finding leads with cited reasons, deciding on them, and exporting
 - [Integrations](integrations.md) — connecting your social, analytics, and advertising accounts
 - [Network](network.md) — importing your LinkedIn connections so Lane can find reach opportunities
-- [Connect your AI agent](connect-your-ai-agent.md) — use Claude, ChatGPT, Hermes, Grok or Gemini as a remote control for Lane, with your approvals kept in the app
+- [Connect your AI agent](connect-your-ai-agent.md) — use Claude, ChatGPT, Hermes, Grok or Gemini as a remote control for Lane
 
 ## Known issues & releases
 

@@ -42,8 +42,8 @@ https://mcp.luminarylane.app/mcp
 
 ## Good to know
 
-- Hermes can ask before it uses tools that change things. In your Hermes configuration, set `trust: untrusted` on the `lane` server. Note that Hermes's auto-approve mode (YOLO) skips that question, and because Lane's edits apply immediately, leave it off when you use Lane.
-- Lane's approval tools are not visible to a connected agent, so Hermes cannot approve, publish or send even if it is told to.
+- Hermes can ask before it uses tools that change things. In your Hermes configuration, set `trust: untrusted` on the `lane` server. Note that Hermes's auto-approve mode (YOLO) skips that question, and because Lane's changes apply immediately, leave it off when you use Lane.
+- A connected agent can approve and publish drafts, delete some items and spend AI credits. See [what your agent can do](connect-your-ai-agent.md#what-your-agent-can-do).
 
 ## Troubleshooting
 
