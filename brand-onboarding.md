@@ -12,7 +12,7 @@ Once your plan is active, the **first Cycle** page walks you through three small
 
 1. **Confirm what Lane learned.** During signup Lane reads your website and extracts your Brand Foundation — what makes you different, your objectives, your audiences, your content pillars. Review it and refine anything that's off: a sharper foundation means a sharper Cycle.
 2. **Ask your first question.** Pick one question to aim Lane's first Cycle at — for example, *"Which channel should we focus on first, and why?"* Choose a suggestion or write your own.
-3. **See how the first Cycle runs.** Once your plan is active, Lane schedules a full operating pass over your brand — reading signals, drafting answers to your question, and preparing proposals. Every proposal waits for your approval before anything is published or sent. **Nothing ships without you.**
+3. **See how the first Cycle runs.** Once your plan is active, Lane schedules a full operating pass over your brand — reading signals, drafting answers to your question, and preparing proposals. Drafts wait for approval before anything is published or sent: yours in the app, or through an [AI agent](connect-your-ai-agent.md) you have chosen to connect.
 
 Then open your workspace — Lane takes it from there.
 
