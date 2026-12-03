@@ -1,0 +1,32 @@
+lead-generation.md
+  s_7a4406c21cc0d8::t_6e90f098ddf748 1-54
+connect-hermes.md
+  s_7a4406c21cc0d8::t_f12cd569f3a860 45
+  s_7a4406c21cc0d8::t_80fb7e0fc4a8d7 46
+connect-your-ai-agent.md
+  s_7a4406c21cc0d8::t_2adaee4fff92dd 3
+  s_7a4406c21cc0d8::t_6e979a7e31f66d 48-50
+  s_7a4406c21cc0d8::t_38e88a910d436a 41-44
+  s_7a4406c21cc0d8::t_c62b1895d045fb 56
+  s_7a4406c21cc0d8::t_2f5329109e00e1 65
+README.md
+  s_7a4406c21cc0d8::t_67975f609a4acc 18
+  s_7a4406c21cc0d8::t_86211681ae3379 3
+  s_7a4406c21cc0d8::t_e6b64fcf913ede 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "75468c58fda89243e952f177fdfdbcda3cb7ce8d",
+  "prompts": {},
+  "sessions": {
+    "s_7a4406c21cc0d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2922532b-d345-4df1-8873-04f195fe2e6e",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Raveen Beemsingh <raveen.b@gmail.com>"
+    }
+  }
+}
