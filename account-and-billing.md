@@ -33,7 +33,7 @@ As Lane adds more features, they draw on the same balance. You never buy credits
 
 - **One balance for your account.** All your brands share it.
 - **Plan credits:** every $100 of your monthly plan fee, extra spaces included, adds 1,000 credits with each paid month. Use them within that billing period: unused plan credits do not carry over to the next one.
-- **Starter credits:** a new account gets 100 credits, which last 30 days. Plan credits start with your first paid invoice, so during a free trial your starter credits are what you have.
+- **Starter credits:** a new account gets 250 credits, which last 30 days. Plan credits start with your first paid invoice, so during a free trial your starter credits are what you have.
 - **Where to see them:** **Profile → AI credits** shows your balance.
 - **When they run out:** Lane puts new AI work on hold while your balance is empty. It can resume once credits are added, for example when your next paid billing period starts. There is no separate cap on how much of your balance you can use.
 
@@ -59,7 +59,7 @@ Lane's own AI work, including strategy, drafting, and AI-generated copy, images,
 
 ## Free trial
 
-The Discover plan includes a **30-day free trial** for new subscribers, then $100/month. A card is required, and you aren't charged if you cancel before the trial ends. There is one free trial per account. Growth, Scale and Agency don't include a trial. Plan AI credits start with your first paid invoice; during the trial, your 100 starter credits are what you have.
+The Discover plan includes a **30-day free trial** for new subscribers, then $100/month. A card is required, and you aren't charged if you cancel before the trial ends. There is one free trial per account. Growth, Scale and Agency don't include a trial. Plan AI credits start with your first paid invoice; during the trial, your 250 starter credits are what you have.
 
 ## Managing billing
 
