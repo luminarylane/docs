@@ -1,0 +1,23 @@
+content.md
+  s_7a4406c21cc0d8::t_e70cdb459bed41 9
+  s_7a4406c21cc0d8::t_12f3654c6db6f4 61
+  s_7a4406c21cc0d8::t_e3e9f63d7a28f2 46-50
+  s_7a4406c21cc0d8::t_e58444437f8d13 70-71
+  s_7a4406c21cc0d8::t_2758bc73b89cf5 76-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4281e6f0fce0cea3460c0f873f7df6d6f329cf0c",
+  "prompts": {},
+  "sessions": {
+    "s_7a4406c21cc0d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2922532b-d345-4df1-8873-04f195fe2e6e",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Raveen Beemsingh <raveen.b@gmail.com>"
+    }
+  }
+}
