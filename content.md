@@ -6,7 +6,7 @@ Describe an idea once. Lane writes the pieces for you to review. **Nothing goes 
 
 Open **Content** in your brand's workspace.
 
-<!-- PLACEHOLDER-355 screenshot: the Content page with "What do you want to say?" -->
+![The Content page with an idea described](images/content/idea-input.webp)
 
 ## Write a good idea
 
@@ -43,7 +43,11 @@ Good to know:
 - To publish, [connect the account](integrations.md) first.
 - **Creator pitches are never sent by Lane,** and Lane is not an influencer marketplace or database. Not every creator has an email address. If Lane finds nobody it can write a usable pitch to, you get a template and a note saying so.
 
-<!-- PLACEHOLDER-355 screenshot: sample image post and sample video post -->
+![A picture Lane made for an Instagram post](images/content/sample-instagram.webp)
+
+![A blog article piece with its header picture](images/content/article.webp)
+
+![A creator pitch piece, creator details blurred](images/content/creator-pitch.webp)
 
 ## Review and approve
 
@@ -54,7 +58,7 @@ Lane emails you when the pieces are ready. Open the idea to read each one, and e
 - A **Now** idea's posts go out shortly after you approve.
 - **Stop** drops anything that has not gone out. Published posts stay. A stopped idea cannot be restarted, and used credits are not refunded.
 
-<!-- PLACEHOLDER-355 screenshot: an idea with pieces ready for approval -->
+![An idea ready for approval](images/content/pieces-ready.webp)
 
 ## Add or remove a piece
 
@@ -63,9 +67,13 @@ You can do both before or after approval.
 - **Add** a piece for a new place, or a second one for a place you already use. You can say what it should be about. It uses AI credits and waits for its own yes (**Approve new pieces**). What you approved before does not change.
 - **Remove** a piece, which also cancels its scheduled post. A published piece, one marked done, or the idea's only piece cannot be removed. Removing cannot be undone.
 
+![The Add a piece window, showing about how many AI credits it uses](images/content/add-piece.webp)
+
 ## Choose the language
 
 Before anything is written, **Writing in** shows the language for each social place, taken from your channel and brand settings. Press **Change** to pick languages for this idea only (up to 5). Your settings stay as they are.
+
+![Choosing the languages for one idea](images/content/language.webp)
 
 ## Things you always want mentioned
 
