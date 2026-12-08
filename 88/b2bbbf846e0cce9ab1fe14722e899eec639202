@@ -1,0 +1,28 @@
+account-and-billing.md
+  s_7a4406c21cc0d8::t_16c17ca80b0a45 28
+connect-your-ai-agent.md
+  s_7a4406c21cc0d8::t_a903d59570d14d 3
+  s_7a4406c21cc0d8::t_ec8921ca3daa08 44-45
+connect-chatgpt.md
+  s_7a4406c21cc0d8::t_3f9f0edf6618bb 26-30
+README.md
+  s_7a4406c21cc0d8::t_606c87f5a02c92 15
+content.md
+  s_7a4406c21cc0d8::t_66c4ac814ae30d 1-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88b2bbbf846e0cce9ab1fe14722e899eec639202",
+  "prompts": {},
+  "sessions": {
+    "s_7a4406c21cc0d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2922532b-d345-4df1-8873-04f195fe2e6e",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Raveen Beemsingh <raveen.b@gmail.com>"
+    }
+  }
+}
