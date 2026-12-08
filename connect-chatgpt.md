@@ -23,6 +23,11 @@ https://mcp.luminarylane.app/mcp
 <!-- TODO(screenshot): the approval page showing a chatgpt.com address -->
 <!-- TODO(screenshot): ChatGPT listing brands from a test brand -->
 
+## Create content from ChatGPT
+
+<!-- UNTESTED-355: not yet run end to end from ChatGPT. -->
+Ask something like "Create a content idea for my brand: our autumn menu starts Friday." See [Content](content.md#use-chatgpt-or-another-ai-agent) for more example prompts.
+
 ## Good to know
 
 - **Each ChatGPT connector has its own address that it sends you back to.** That is why the approval page shows the full address, including the id at the end. If you did not just create that connector yourself, press **Cancel**.
