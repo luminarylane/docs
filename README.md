@@ -12,6 +12,7 @@ Luminary Lane is your AI marketing team. Lane — your AI CMO — studies your b
 
 - [Account & billing](account-and-billing.md) — plans, weekly Lane Cycles, AI credits, add-ons, and how billing works
 - [Brand onboarding](brand-onboarding.md) — your first-run walkthrough and a tour of the workspace
+- [Content](content.md) — one idea, written as posts, articles and creator pitches for you to approve
 - [Lead generation](lead-generation.md) — finding leads with cited reasons, deciding on them, and exporting
 - [Integrations](integrations.md) — connecting your social, analytics, and advertising accounts
 - [Network](network.md) — importing your LinkedIn connections so Lane can find reach opportunities

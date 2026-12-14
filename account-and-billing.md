@@ -25,6 +25,7 @@ You can change plans any time from **Profile → Billing → Change plan**.
 AI credits pay for Lane's AI work, whichever feature does it. How many a task uses depends on the work involved.
 
 - **Lead generation:** finding and checking leads for a brand.
+- **Content:** writing the pieces of an idea, and making their images and video.
 - **Traction:** testing channels and running the work that comes out of it.
 - **Chat:** talking to Lane about your brands. It no longer needs an add-on.
 - **Lane's other AI work:** strategy, drafting, and AI-generated copy, images, and video.

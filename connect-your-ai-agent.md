@@ -1,6 +1,6 @@
 # Connect your AI agent
 
-If you already work with a personal AI agent, you can connect it to Lane. Your agent becomes the remote control: you ask it about your brands, and it reads from Lane, makes edits, approves drafts and runs lead searches for you. Lane keeps running your marketing in its own cloud. **A connected agent acts with your sign-in, so connect only an agent you trust and check what it does.**
+If you already work with a personal AI agent, you can connect it to Lane. Your agent becomes the remote control: you ask it about your brands, and it reads from Lane, makes edits, approves drafts, creates content and runs lead searches for you. Lane keeps running your marketing in its own cloud. **A connected agent acts with your sign-in, so connect only an agent you trust and check what it does.**
 
 ## What you need
 
@@ -41,6 +41,7 @@ The name an app shows on that page is chosen by the app itself, so check the add
 - **Edit, approve or reject drafts, and publish what it approves,** now or on a schedule.
 - Change traction settings and start runs.
 - **Delete** personas, competitors, market events and objectives.
+- Create a [content idea](content.md), which spends AI credits, change its pieces, and approve or stop it.
 - Start a [lead search](lead-generation.md), which spends AI credits, read the leads, and record your decisions.
 
 ## What stays with you
