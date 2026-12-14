@@ -1,7 +1,5 @@
 # Content
 
-<!-- GATE: Content is not on production yet. Do not merge until it is (luminarylane-website#355). -->
-
 Describe an idea once. Lane writes the pieces for you to review. **Nothing goes out until you approve it.**
 
 Open **Content** in your brand's workspace.
@@ -22,6 +20,8 @@ Then choose:
 - **When:** **Now**, **On a date**, or **Over some weeks** (up to 12 weeks, once, twice or four times a week).
 - **Where it goes:** pick places and Lane makes something for each. Pick none and Lane suggests them.
 
+- **How big a push** (for **Now** and **On a date**): **Light** is one piece each on 2 or 3 places, **Standard** one piece per place up to 5, and **Heavy** covers more places and gives the main ones an announcement, a follow-up and a reminder over 5 days. If you picked places, Light and Standard make one piece for each.
+
 Press **Get drafts**. This uses [AI credits](account-and-billing.md#ai-credits).
 
 ## What each piece gives you
@@ -30,10 +30,10 @@ Press **Get drafts**. This uses [AI credits](account-and-billing.md#ai-credits).
 | --- | --- | --- |
 | LinkedIn, Instagram, Facebook, X, Bluesky | A post, with an image, a short video, or text only | Published to your connected account |
 | YouTube | A short video with a thumbnail | Published to your connected channel |
-| Blog article | An article with a header picture | Appears in your **Actions** queue; you publish it |
-| Search article (SEO and answer engines) | An article with a header picture | Appears in your **Actions** queue; you publish it |
-| Community post | Text to paste, and sometimes places to post it | Appears in your **Actions** queue; you post it |
-| Creator pitch | Up to three pitches, one per creator | Appears in your **Actions** queue; you send them |
+| Blog article | An article with a header picture | Appears in **Today**; you publish it |
+| Search article (SEO and answer engines) | An article with a header picture | Appears in **Today**; you publish it |
+| Community post | Text to paste, and sometimes places to post it | Appears in **Today**; you post it |
+| Creator pitch | Up to three pitches, one per creator | Appears in **Today**; you send them |
 
 Good to know:
 
@@ -81,17 +81,13 @@ If every piece needs something, such as a disclosure or a name, put it in your g
 
 - **Social posts:** in Presence outlet settings, use **Channel guidance** or **Guardrails**. **Guidance on one outlet applies to that outlet only.** Add it to each outlet that needs it.
 - **Blog articles, search articles and community posts:** use Lane's **Strategic guidance** and **Guardrails & rules** in Lane settings.
-<!-- VERIFY-355: confirm both settings paths on stage, including that required mentions are picked up for articles and community posts. -->
-
 This helps Lane, but it is not a guarantee. Check the draft before you approve it.
 
 ## Where to share it
 
-On an idea, **Find places** looks for communities, newsletters and publications where your customers might see it. It uses AI credits and takes a few minutes. Check each place and its rules yourself. Lane posts nothing there.
+As Lane writes an idea, she also looks for communities, newsletters and publications where your customers might see it, and lists them under **Where to share it**. You can ask her to search again. Searching uses AI credits and takes a few minutes. Check each place and its rules yourself. Lane posts nothing there.
 
 ## Use ChatGPT or another AI agent
-
-<!-- UNTESTED-355: the content tools have not been run end to end from ChatGPT. Test every prompt below, then remove this note. -->
 
 [Connect your agent](connect-your-ai-agent.md) once (for ChatGPT, see [Connect ChatGPT](connect-chatgpt.md)). Then try:
 
@@ -111,7 +107,7 @@ Your agent works with these tools: `content_list`, `content_get`, `content_creat
 - Approving **schedules your social posts to publish**. Ask to see every draft first.
 - Photos cannot be attached from a chat. Start the idea in Lane to use your own.
 - An approved piece is changed in Lane, not from the chat.
-- **Find places** is only in Lane.
+- Lane looks for places to share a new idea either way. Asking for another search is only in Lane.
 
 ## AI credits
 

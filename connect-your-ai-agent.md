@@ -41,7 +41,6 @@ The name an app shows on that page is chosen by the app itself, so check the add
 - **Edit, approve or reject drafts, and publish what it approves,** now or on a schedule.
 - Change traction settings and start runs.
 - **Delete** personas, competitors, market events and objectives.
-<!-- UNTESTED-355: content tools not yet run end to end from ChatGPT. -->
 - Create a [content idea](content.md), which spends AI credits, change its pieces, and approve or stop it.
 - Start a [lead search](lead-generation.md), which spends AI credits, read the leads, and record your decisions.
 
