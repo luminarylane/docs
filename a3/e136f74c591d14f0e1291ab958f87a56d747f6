@@ -1,0 +1,22 @@
+content.md
+  s_7a4406c21cc0d8::t_deb674c99e9254 23-24
+  s_7a4406c21cc0d8::t_f4f7dbdc43069a 110
+  s_7a4406c21cc0d8::t_7ef2b4829a95aa 33-36
+  s_7a4406c21cc0d8::t_6d036519cb859f 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a3e136f74c591d14f0e1291ab958f87a56d747f6",
+  "prompts": {},
+  "sessions": {
+    "s_7a4406c21cc0d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2922532b-d345-4df1-8873-04f195fe2e6e",
+        "model": "unknown"
+      },
+      "human_author": "Raveen Beemsingh <raveen.b@gmail.com>"
+    }
+  }
+}
