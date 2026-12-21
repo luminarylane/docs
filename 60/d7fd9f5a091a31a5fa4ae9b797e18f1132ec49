@@ -1,0 +1,24 @@
+README.md
+  s_29cc216716de7c::t_4623e7a6adaf41 15
+connect-your-ai-agent.md
+  s_29cc216716de7c::t_4bf50d649548ac 46
+campaigns.md
+  s_29cc216716de7c::t_3994eeda380353 1-2,4,6-13,15,17-48
+  s_29cc216716de7c::t_e3b77989a4591f 3,5,14,16,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60d7fd9f5a091a31a5fa4ae9b797e18f1132ec49",
+  "prompts": {},
+  "sessions": {
+    "s_29cc216716de7c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0cfee70-384d-40a0-b0ce-ef30f5bafdbd",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Raveen Beemsingh <raveen.b@gmail.com>"
+    }
+  }
+}
