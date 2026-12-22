@@ -43,6 +43,7 @@ The name an app shows on that page is chosen by the app itself, so check the add
 - **Delete** personas, competitors, market events and objectives.
 - Create a [content idea](content.md), which spends AI credits, change its pieces, and approve or stop it.
 - Start a [lead search](lead-generation.md), which spends AI credits, read the leads, and record your decisions.
+- Start a [campaign](campaigns.md), which spends AI credits, read what Lane wrote for it, and cancel it.
 
 ## What stays with you
 
