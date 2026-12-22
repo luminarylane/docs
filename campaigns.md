@@ -29,8 +29,6 @@ Lane picks channels from your request. If you name one yourself, pick the one th
 - **Press and publications:** public relations.
 - **Companies you could make a deal with** (partners, resellers, joint ventures): business development. It does not find bloggers, creators or press.
 
-If you ask for bloggers on the business development channel, Lane still plans it but says in the plan that it finds partner companies, not creators.
-
 ## Partner searches
 
 Partner and influencer items list named organisations or people. For each one your agent can show:
