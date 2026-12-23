@@ -13,7 +13,7 @@ This page is for agents connected as described in [Connect your AI agent](connec
 
 ## Approving
 
-Approving is the step that schedules posts, creates ads that spend from your ad account, and hands you outreach drafts. Whether your agent can do it depends on how it is connected. If it does not have an approve tool, approve in the app. With an API key, approving needs the **can approve plans** switch on your Lane profile page. Ask your agent to show you the drafts and the cost first, and say yes only when you are happy.
+Approving is the step that schedules posts and hands you outreach drafts. For ads, Lane then drafts each one for you to approve on its own; an approved ad is created paused and spends nothing until you activate it. Whether your agent can do it depends on how it is connected. If it does not have an approve tool, approve in the app. With an API key, approving needs the **can approve plans** switch on your Lane profile page. Ask your agent to show you the drafts and the cost first, and say yes only when you are happy.
 
 ## It uses AI credits
 
