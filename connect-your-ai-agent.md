@@ -5,7 +5,7 @@ If you already work with a personal AI agent, you can connect it to Lane. Your a
 ## What you need
 
 - A Lane account with at least one brand.
-- An AI agent that lets you add connectors, which are extra tools you point it at (this works through a standard called MCP). We have tested **Claude**, **ChatGPT**, **Hermes**, **Grok** and **Gemini**; see the guide for yours below.
+- An AI agent that lets you add connectors, which are extra tools you point it at (this works through a standard called MCP). We have tested **Claude**, **ChatGPT**, **Hermes**, **Grok**, **Gemini** and **Muse**; see the guide for yours below.
 - Lane's connector address:
 
 ```
@@ -19,6 +19,7 @@ https://mcp.luminarylane.app/mcp
 - [Hermes](connect-hermes.md) — add Lane from the command line
 - [Grok](connect-grok.md) — add Lane as a custom connector
 - [Gemini](connect-gemini.md) — add Lane as a custom connected app
+- [Muse](connect-muse.md) — tell Muse to add Lane as a custom connector
 
 We list an agent only after we have tested it, and we add more as they pass.
 

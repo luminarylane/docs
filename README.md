@@ -17,7 +17,7 @@ Luminary Lane is your AI marketing team. Lane — your AI CMO — studies your b
 - [Lead generation](lead-generation.md) — finding leads with cited reasons, deciding on them, and exporting
 - [Integrations](integrations.md) — connecting your social, analytics, and advertising accounts
 - [Network](network.md) — importing your LinkedIn connections so Lane can find reach opportunities
-- [Connect your AI agent](connect-your-ai-agent.md) — use Claude, ChatGPT, Hermes, Grok or Gemini as a remote control for Lane
+- [Connect your AI agent](connect-your-ai-agent.md) — use Claude, ChatGPT, Hermes, Grok, Gemini or Muse as a remote control for Lane
 
 ## Known issues & releases
 
